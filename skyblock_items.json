@@ -14656,6 +14656,18 @@
     },
     {
       "category": "MEMENTO",
+      "description": "%%dark_gray%%%%italic%%A poster that was stuck up by the Fishing Outpost. The paper is crinkled from the sea spray.",
+      "id": "HUB_FISHING_CHALLENGE_FLYER",
+      "item_specific": {
+        "memorable_event_key": "bits_and_baits"
+      },
+      "material": "MAP",
+      "museum": true,
+      "name": "Hub Fishing Challenge Flyer",
+      "tier": "SPECIAL"
+    },
+    {
+      "category": "MEMENTO",
       "description": "\n%%dark_gray%%It's about sending a message...",
       "durability": 3,
       "id": "BURNING_COINS",
@@ -147999,6 +148011,6 @@
       "tier": "SPECIAL"
     }
   ],
-  "lastUpdated": 1794932196548,
+  "lastUpdated": 1796060063388,
   "success": true
 }
